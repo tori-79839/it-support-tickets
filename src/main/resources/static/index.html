@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets - IT Support Tickets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>IT Support Tickets</strong>
+    <a href="index.html" aria-current="page">Tickets</a>
+    <a href="customers.html">Customers</a>
+    <a href="statistics.html">Statistics</a>
+  </nav>
+
+  <main>
+  <h1>Tickets</h1>
+  <p id="error" role="alert"></p>
+
+  <form id="form">
+    <label>Title <input id="title" maxlength="100" required></label>
+    <label>Description <textarea id="description" maxlength="1000" rows="3"></textarea></label>
+    <label>Customer <select id="customer" required></select></label>
+    <label>Priority
+      <select id="priority">
+        <option>LOW</option>
+        <option selected>MEDIUM</option>
+        <option>HIGH</option>
+      </select>
+    </label>
+    <label>Status
+      <select id="status">
+        <option>OPEN</option>
+        <option>IN_PROGRESS</option>
+        <option>RESOLVED</option>
+      </select>
+    </label>
+    <div class="buttons">
+      <button type="submit">Save</button>
+      <button type="reset">Clear</button>
+    </div>
+  </form>
+
+  <label>Show
+    <select id="filter">
+      <option value="">All tickets</option>
+      <option>OPEN</option>
+      <option>IN_PROGRESS</option>
+      <option>RESOLVED</option>
+    </select>
+  </label>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Title</th><th>Description</th><th>Customer</th><th>Priority</th><th>Status</th><th>Created</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  </main>
+
+  <script src="api.js"></script>
+  <script src="tickets.js"></script>
+</body>
+</html>
