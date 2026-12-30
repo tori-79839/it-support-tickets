@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistics - IT Support Tickets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>IT Support Tickets</strong>
+    <a href="index.html">Tickets</a>
+    <a href="customers.html">Customers</a>
+    <a href="statistics.html" aria-current="page">Statistics</a>
+  </nav>
+
+  <main>
+  <h1>Statistics</h1>
+  <p id="error" role="alert"></p>
+
+  <div class="box">
+    <h2>Total tickets</h2>
+    <strong id="total"></strong>
+  </div>
+
+  <div class="box">
+    <h2>By status</h2>
+    <div id="byStatus"></div>
+  </div>
+
+  <div class="box">
+    <h2>By priority</h2>
+    <div id="byPriority"></div>
+  </div>
+  </main>
+
+  <script src="api.js"></script>
+  <script src="statistics.js"></script>
+</body>
+</html>
